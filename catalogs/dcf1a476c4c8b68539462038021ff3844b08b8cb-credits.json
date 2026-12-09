@@ -1,0 +1,1208 @@
+[
+  {
+    "number": "JZ0001",
+    "id": "buildings-proc-hz-longmen-court",
+    "name": "龙门天井厅宅",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0002",
+    "id": "buildings-proc-hz-westlake-pavilion",
+    "name": "西湖临水六角亭",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0003",
+    "id": "buildings-proc-hz-guozhuang-walk",
+    "name": "郭庄园池折廊",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0004",
+    "id": "buildings-proc-hz-canal-arch-bridge",
+    "name": "运河三孔石拱步桥",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0005",
+    "id": "buildings-proc-hz-qiaoxi-godown",
+    "name": "桥西码头转运仓",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/2cd06d5a3fef4bb9838cbba3bcf27015417bb022/source-buildings-a9c6b66191fc52e5b3f7.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0006",
+    "id": "buildings-proc-hz-xiaohe-rice-shop",
+    "name": "小河直街河埠米行",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0007",
+    "id": "buildings-proc-hz-wengjiashan-teahouse",
+    "name": "翁家山临台茶舍",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0008",
+    "id": "buildings-proc-hz-longwu-roastery",
+    "name": "外桐坞炒茶作坊",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/150e8003fd197476cc3e2dcbf4a1caa3b312ef20/source-buildings-a36fbdfb7c5aa3c46bc1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0009",
+    "id": "buildings-proc-hz-hangluo-weaving-hall",
+    "name": "杭罗透光织场",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0010",
+    "id": "buildings-proc-hz-qiantang-tide-tower",
+    "name": "钱塘八角观潮楼",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/buildings",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0011",
+    "id": "buildings-hq-berlin-shopfront",
+    "name": "柏林弗里德里希斯海因店面",
+    "author": "Azad Balabanian",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/a-shop-in-friedrichshain-berlin-db31aa66748d4146b52def68294b86ee",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0012",
+    "id": "buildings-hq-stieff-silver",
+    "name": "斯蒂夫银器厂",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/stieff-silver-building-c39960f200064c9ea81eba58a45fd853",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0013",
+    "id": "buildings-hq-obozerskaya-station",
+    "name": "奥博泽尔斯卡娅木车站",
+    "author": "Mikhail Volkov",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/eaf01bb74b5a47e59f1ab104ed2303c0",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0014",
+    "id": "buildings-hq-halikko-windmill",
+    "name": "哈利科木风车",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/windmill-in-halikko-kreivinmaki-finland-2a43c8bd492d4d11ad73e1d3f7ccb58a",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0015",
+    "id": "buildings-hq-zubrnice-chapel",
+    "name": "祖布尔尼采圣三小堂",
+    "author": "kubacpetr；地面摄影 matousekfoto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/chapel-of-holy-trinity-in-zubrnice-51de2b1c040548458207f148b9aeba29",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0016",
+    "id": "buildings-hq-kizhi-lazarus",
+    "name": "基日岛拉撒路木教堂",
+    "author": "Mikhail Volkov",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/church-of-resurrection-of-lazarus-kizhi-island-e0dac10c232044e7baef110f16226b10",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0017",
+    "id": "buildings-hq-kokura-keep",
+    "name": "小仓城天守",
+    "author": "AVATTA",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/kokura-castle-aba23531911c45439067a6e0aaccad07",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0018",
+    "id": "buildings-hq-clifton-valve-house",
+    "name": "克利夫顿公园阀门房",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/clifton-park-valve-house-4797800d83f74e07a97e5350639e26d1",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0019",
+    "id": "buildings-hq-seven-foot-knoll",
+    "name": "七英尺浅滩灯塔",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/seven-foot-knoll-lighthouse-949111fbde5b4564811cad303b09727c",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0020",
+    "id": "buildings-hq-caer-gai-house",
+    "name": "凯尔盖石砌宅邸",
+    "author": "Mark Walters",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/caer-gai-17th-c-house-llanuwchllyn-gwynedd-863fc5f0d4504a97a855a8d998659c3f",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0021",
+    "id": "buildings-hq-holbeach-chapel",
+    "name": "霍尔比奇墓园礼拜堂",
+    "author": "JackMGlauser",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/holbeach-cemetery-chapel-lincolnshire-uk-11d45085a31d422cb2b28eb7328d989a",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0022",
+    "id": "buildings-hq-louhisaari-manor",
+    "name": "洛希萨里庄园",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/louhisaari-manor-in-askainen-finland-79a42fdf84bb4f739bca9da1c86f668f",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0023",
+    "id": "buildings-hq-katowice-water-tower",
+    "name": "卡托维兹老水塔",
+    "author": "Śląskogrametria（GLB 原署名 Z）",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/old-water-tower-katowice-5cffd03d87a141f0a97a8c6432e87b2a",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0024",
+    "id": "buildings-hq-carnegie-mansion",
+    "name": "纽约卡内基宅邸",
+    "author": "3D Systems / Cooper Hewitt, Smithsonian Design Museum",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://3d.si.edu/object/3d/carnegie-mansion-exterior%3A5010a19c-2f7f-4325-b43c-bebe6711b473",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0025",
+    "id": "buildings-hq-point-of-pines-cabin",
+    "name": "南卡罗来纳州松岬种植园木屋",
+    "author": "Smithsonian National Museum of African American History and Culture；藏品由 The Edisto Island Historic Preservation Society 捐赠",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://3d.si.edu/object/3d/cabin-point-pines-plantation-charleston-county-south-carolina%3A5879321a-d9ef-4791-a036-8413b640289d",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0026",
+    "id": "buildings-hq-west-yorkshire-stone-cottage",
+    "name": "西约克郡十七世纪石屋",
+    "author": "lampycol",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/house-model-029e72360e3d440db3d59722de5c0e83",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0027",
+    "id": "buildings-hq-kynigos-katholikon",
+    "name": "雅典基尼戈斯修道院主教堂",
+    "author": "Styliani Verykokou, Konstantinos Nikolitsas, George Piniotis, Regina Chliverou, Efi Dimopoulou",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://zenodo.org/records/20639553",
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0028",
+    "id": "buildings-proc-tide-boathouse",
+    "name": "潮汐船棚",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0029",
+    "id": "buildings-proc-lantern-glasshouse",
+    "name": "高侧窗育苗温室",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0030",
+    "id": "buildings-proc-northlight-printworks",
+    "name": "北窗印刷工场",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0031",
+    "id": "buildings-proc-arcade-market",
+    "name": "拱廊香料市集",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0032",
+    "id": "buildings-proc-copper-oast",
+    "name": "铜帽干燥窑",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0033",
+    "id": "buildings-proc-terrace-reading-room",
+    "name": "退台社区阅览室",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0034",
+    "id": "buildings-proc-ridge-refuge",
+    "name": "山脊三角避雨屋",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0035",
+    "id": "buildings-proc-octagon-bandstand",
+    "name": "八角公园音乐亭",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0036",
+    "id": "buildings-proc-butterfly-tram-stop",
+    "name": "蝶翼电车候车亭",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0037",
+    "id": "buildings-proc-raceway-watermill",
+    "name": "石渠水磨坊",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/5101ed565879e294c11a0dc0117a4bb1a86985d5/source-buildings-8b4ef158e0203dc7cd14.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0038",
+    "id": "buildings-scan-8eb70a32133b",
+    "name": "芬兰万哈林纳谷仓牛舍",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/cowshed-in-vanhalinna-lieto-finland-8eb70a32133b487c8e5da250dfd458c6",
+    "sources": [
+      "https://sketchfab.com/3d-models/cowshed-in-vanhalinna-lieto-finland-8eb70a32133b487c8e5da250dfd458c6",
+      "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-151/8eb70a32133b487c8e5da250dfd458c6.glb"
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0039",
+    "id": "buildings-scan-aff49c4fc248",
+    "name": "芬兰图奥尔拉旧磨坊",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/mill-in-kaarina-finland-aff49c4fc24842bb8c874abd79484472",
+    "sources": [
+      "https://sketchfab.com/3d-models/mill-in-kaarina-finland-aff49c4fc24842bb8c874abd79484472",
+      "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-083/aff49c4fc24842bb8c874abd79484472.glb"
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0040",
+    "id": "buildings-scan-a1a3a91609a2",
+    "name": "奥因斯上磨坊",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/owings-upper-mill-a1a3a91609a240cca3b0218ac22200b1",
+    "sources": [
+      "https://sketchfab.com/3d-models/owings-upper-mill-a1a3a91609a240cca3b0218ac22200b1",
+      "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-115/a1a3a91609a240cca3b0218ac22200b1.glb"
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0041",
+    "id": "buildings-scan-6bca9bc249c8",
+    "name": "罗林斯温室植物馆",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/howard-peter-rawlings-conservatory-6bca9bc249c84f718876813193072dd6",
+    "sources": [
+      "https://sketchfab.com/3d-models/howard-peter-rawlings-conservatory-6bca9bc249c84f718876813193072dd6",
+      "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-037/6bca9bc249c84f718876813193072dd6.glb"
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0042",
+    "id": "buildings-v4-hz-metro-entrance",
+    "name": "杭州轨道站口 · 双坡玻璃雨棚",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/2cd06d5a3fef4bb9838cbba3bcf27015417bb022/source-buildings-a9c6b66191fc52e5b3f7.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0043",
+    "id": "buildings-v4-hz-waterbus-pontoon",
+    "name": "运河水巴候船趸亭",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/2cd06d5a3fef4bb9838cbba3bcf27015417bb022/source-buildings-a9c6b66191fc52e5b3f7.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0044",
+    "id": "buildings-v4-hz-neighborhood-wet-market",
+    "name": "杭州社区水产菜场",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/183df77128b55436d469ac921bf17db254619faf/source-buildings-b00c1a8ad9880f720d1f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0045",
+    "id": "buildings-v4-hz-flower-harbor-moon-gate",
+    "name": "花港园林月门与花架廊",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/183df77128b55436d469ac921bf17db254619faf/source-buildings-1317088dbf9f4722ea13.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0046",
+    "id": "buildings-v4-hz-xixi-boatwright",
+    "name": "西溪龙舟修造排架",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/183df77128b55436d469ac921bf17db254619faf/source-buildings-1317088dbf9f4722ea13.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0047",
+    "id": "buildings-v4-hz-riverbank-sluice",
+    "name": "之江圩区小型提板闸",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/183df77128b55436d469ac921bf17db254619faf/source-buildings-4f7b7f208632f58dd6ba.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0048",
+    "id": "buildings-v4-hz-fuyang-paper-vat",
+    "name": "富阳竹纸抄造间",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/183df77128b55436d469ac921bf17db254619faf/source-buildings-c93419ce6bef340d44a2.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0049",
+    "id": "buildings-scan-8fb4773d006a",
+    "name": "带壁面彩饰的旧街屋门面",
+    "author": "3dhdscan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/the-facade-of-an-old-house-8fb4773d006a4917a65aebf320515998",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/the-facade-of-an-old-house-8fb4773d006a4917a65aebf320515998"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-116/8fb4773d006a4917a65aebf320515998.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0050",
+    "id": "buildings-scan-e2ad197a958d",
+    "name": "拉脱维亚里耶涅基风磨遗址",
+    "author": "Viesturs Dille",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/rijnieku-vejdzirnavas-e2ad197a958d4f8ab8e5cdd7d73c3b42",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/rijnieku-vejdzirnavas-e2ad197a958d4f8ab8e5cdd7d73c3b42"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-064/e2ad197a958d4f8ab8e5cdd7d73c3b42.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0051",
+    "id": "buildings-scan-5142b456d675",
+    "name": "废弃坡顶小站房",
+    "author": "Vasilis Haroupas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/abandoned-train-station-5142b456d67546fc9abbd29d1693639e",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/abandoned-train-station-5142b456d67546fc9abbd29d1693639e"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-157/5142b456d67546fc9abbd29d1693639e.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0052",
+    "id": "buildings-scan-e48dc73afd86",
+    "name": "涂鸦平顶砖砌值房",
+    "author": "Abandoned Scans",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/brick-building-free-e48dc73afd864eac9b5a5c73a7ee74ff",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/brick-building-free-e48dc73afd864eac9b5a5c73a7ee74ff"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-026/e48dc73afd864eac9b5a5c73a7ee74ff.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0053",
+    "id": "buildings-scan-1a6f03e7b10a",
+    "name": "纽约石墙旅馆沿街面",
+    "author": "Miguel Bandera",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/the-stonewall-inn-photogrammetry-scan-1a6f03e7b10a4115ac6f079bf60bfaba",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/the-stonewall-inn-photogrammetry-scan-1a6f03e7b10a4115ac6f079bf60bfaba"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-148/1a6f03e7b10a4115ac6f079bf60bfaba.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0054",
+    "id": "buildings-scan-80b37c94bb08",
+    "name": "巴尔的摩旧美容学校街屋",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/baltimore-school-of-beauty-culture-80b37c94bb08495e99cf12d1d6026ea5",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/baltimore-school-of-beauty-culture-80b37c94bb08495e99cf12d1d6026ea5"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-002/80b37c94bb08495e99cf12d1d6026ea5.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0055",
+    "id": "buildings-scan-0f080e7890a2",
+    "name": "肯特韦尔庄园陶窑",
+    "author": "Beer Knight",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/pottery-kiln-kentwell-hall-suffolk-0f080e7890a24718a85f18f0835a47cf",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/pottery-kiln-kentwell-hall-suffolk-0f080e7890a24718a85f18f0835a47cf"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-106/0f080e7890a24718a85f18f0835a47cf.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0056",
+    "id": "buildings-scan-745ab213fd9d",
+    "name": "大同云冈第20窟主尊与崖壁",
+    "author": "Di Luo 罗迪",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/yungang-cave-20-745ab213fd9d468e9646a99c60f1183e",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/yungang-cave-20-745ab213fd9d468e9646a99c60f1183e"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-119/745ab213fd9d468e9646a99c60f1183e.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0057",
+    "id": "buildings-scan-26516a817a17",
+    "name": "长苔红瓦巷尾平房",
+    "author": "nedo",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/old-abandoned-house-26516a817a1746d190527ae3f6e317a1",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/old-abandoned-house-26516a817a1746d190527ae3f6e317a1"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-058/26516a817a1746d190527ae3f6e317a1.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0058",
+    "id": "buildings-scan-3da761737f17",
+    "name": "西里尔与美多德教堂山墙",
+    "author": "VR3D.CZ | Libor Telupil",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/entry-to-church-of-saints-cyril-and-methodius-3da761737f174f9c9fd79993f4485a3c",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/entry-to-church-of-saints-cyril-and-methodius-3da761737f174f9c9fd79993f4485a3c"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-058/3da761737f174f9c9fd79993f4485a3c.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0059",
+    "id": "buildings-scan-f1c78e82d9ce",
+    "name": "奥斯托波维采未完工拱桥",
+    "author": "3dhdscan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/hitler-highway-unfinished-bridge-at-ostopovice-f1c78e82d9ce40b08c06748cf56b0c07",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/hitler-highway-unfinished-bridge-at-ostopovice-f1c78e82d9ce40b08c06748cf56b0c07"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-143/f1c78e82d9ce40b08c06748cf56b0c07.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0060",
+    "id": "buildings-scan-4a31d813346b",
+    "name": "低矮厂房的锯齿山墙",
+    "author": "Abandoned Scans",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/old-factory-facade-01-4a31d813346b43bdadef9815197f2703",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/old-factory-facade-01-4a31d813346b43bdadef9815197f2703"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-105/4a31d813346b43bdadef9815197f2703.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0061",
+    "id": "buildings-scan-2c5bdd2a41f6",
+    "name": "布罗莫塞尔策钟塔",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/bromo-seltzer-tower-2c5bdd2a41f646db93dd0357c40aa8e5",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/bromo-seltzer-tower-2c5bdd2a41f646db93dd0357c40aa8e5"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-050/2c5bdd2a41f646db93dd0357c40aa8e5.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0062",
+    "id": "buildings-scan-09823ece1122",
+    "name": "老公寓雨棚入口",
+    "author": "Abandoned Scans",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/soviet-building-entrance-with-a-roof-09823ece112247408295241a6d0aa4b1",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/soviet-building-entrance-with-a-roof-09823ece112247408295241a6d0aa4b1"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-064/09823ece112247408295241a6d0aa4b1.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0063",
+    "id": "buildings-scan-711c166176d6",
+    "name": "巴尔的摩公园银行",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/park-bank-711c166176d6415ea29cb89eca587738",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/park-bank-711c166176d6415ea29cb89eca587738"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-138/711c166176d6415ea29cb89eca587738.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0064",
+    "id": "buildings-scan-0442201470a8",
+    "name": "普罗维登储蓄银行柱廊入口",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/provident-savings-bank-0442201470a84509b4ffde045bf1c7d5",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/provident-savings-bank-0442201470a84509b4ffde045bf1c7d5"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-010/0442201470a84509b4ffde045bf1c7d5.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0065",
+    "id": "buildings-scan-e836c50e7e83",
+    "name": "普拉特图书馆克利夫顿分馆",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/enoch-pratt-library-clifton-branch-e836c50e7e83437abcdef3fec9a62683",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/enoch-pratt-library-clifton-branch-e836c50e7e83437abcdef3fec9a62683"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-117/e836c50e7e83437abcdef3fec9a62683.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0066",
+    "id": "buildings-scan-3353cf5bfbda",
+    "name": "巴尔的摩南区旧警署",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/southern-district-police-station-3353cf5bfbda4b8797e845594b0cbfa7",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/southern-district-police-station-3353cf5bfbda4b8797e845594b0cbfa7"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-003/3353cf5bfbda4b8797e845594b0cbfa7.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0067",
+    "id": "buildings-scan-06a1ea6129db",
+    "name": "东大道污水泵站",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/eastern-avenue-sewage-pumping-station-06a1ea6129db498fa9638b6b0221ffce",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/eastern-avenue-sewage-pumping-station-06a1ea6129db498fa9638b6b0221ffce"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-007/06a1ea6129db498fa9638b6b0221ffce.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0068",
+    "id": "buildings-scan-e5ffd43be131",
+    "name": "巴尔的摩客运铁路车库前墙",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/baltimore-city-passenger-railway-co-facade-e5ffd43be1314dabbaacb84750770ada",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/baltimore-city-passenger-railway-co-facade-e5ffd43be1314dabbaacb84750770ada"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-140/e5ffd43be1314dabbaacb84750770ada.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0069",
+    "id": "buildings-scan-cd32d6701414",
+    "name": "舍努特橡胶厂烟囱与机房",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/schenuit-rubber-co-factory-cd32d67014144867830c2ed1df8b551a",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/schenuit-rubber-co-factory-cd32d67014144867830c2ed1df8b551a"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-033/cd32d67014144867830c2ed1df8b551a.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0070",
+    "id": "buildings-scan-624fcabd3028",
+    "name": "东费耶特街带墙绘的砖楼",
+    "author": "Katie Wolfe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/2117-e-fayette-st-624fcabd30284608bc70c7bb6655fcd7",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/2117-e-fayette-st-624fcabd30284608bc70c7bb6655fcd7"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-113/624fcabd30284608bc70c7bb6655fcd7.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0071",
+    "id": "buildings-scan-6e1c0546f2da",
+    "name": "拉脱维亚布拉基庄园织物仓",
+    "author": "Viesturs Dille",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/braki-cloth-store-6e1c0546f2da444492506a50f69294bf",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/braki-cloth-store-6e1c0546f2da444492506a50f69294bf"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-024/6e1c0546f2da444492506a50f69294bf.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0072",
+    "id": "buildings-scan-7d1711185bf0",
+    "name": "芬兰奎维亚石砌庄园主楼",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/kuitiaqvidja-manor-parainen-finland-7d1711185bf046658547941d525dc56b",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/kuitiaqvidja-manor-parainen-finland-7d1711185bf046658547941d525dc56b"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-014/7d1711185bf046658547941d525dc56b.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0073",
+    "id": "buildings-scan-28892f7e2489",
+    "name": "圣塞巴斯蒂昂蓝花砖小堂",
+    "author": "carlos faustino",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/sao-sebastiao-chapel-28892f7e248948ea9eba7e47c33d43a8",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/sao-sebastiao-chapel-28892f7e248948ea9eba7e47c33d43a8"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-044/28892f7e248948ea9eba7e47c33d43a8.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0074",
+    "id": "buildings-scan-6d8713be5a64",
+    "name": "韦韦里露天博物馆石砌谷仓",
+    "author": "Viesturs Dille",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/open-air-museum-veveri-pt3-6d8713be5a644206822165ca557a5a6d",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/open-air-museum-veveri-pt3-6d8713be5a644206822165ca557a5a6d"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-154/6d8713be5a644206822165ca557a5a6d.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0075",
+    "id": "buildings-scan-152c516594e8",
+    "name": "拉脱维亚多穹顶东正教堂",
+    "author": "Viesturs Dille",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/eastern-orthodox-church-152c516594e84d0e984a0e01a18d7c92",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/eastern-orthodox-church-152c516594e84d0e984a0e01a18d7c92"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-046/152c516594e84d0e984a0e01a18d7c92.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0076",
+    "id": "buildings-scan-87061fe21cdb",
+    "name": "拉脱维亚第五号板仓",
+    "author": "Viesturs Dille",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/storage-unit-nr5-87061fe21cdb4ab7a52aa01698bb729f",
+    "sources": [
+      {
+        "label": "作者模型及许可",
+        "url": "https://sketchfab.com/3d-models/storage-unit-nr5-87061fe21cdb4ab7a52aa01698bb729f"
+      },
+      {
+        "label": "归档原文件",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-148/87061fe21cdb4ab7a52aa01698bb729f.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "JZ0077",
+    "id": "buildings-v4-hz-jiande-hangar",
+    "name": "建德通航机库",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://www.sport.gov.cn/n20001280/n20745751/n20767277/c21359003/content.html",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0078",
+    "id": "buildings-v4-hz-yaolin-loose-box-stable",
+    "name": "瑶琳赛事马厩",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://www.hangzhou2022.cn/xwzx/jdxw/ttxw/202205/t20220506_48443.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0079",
+    "id": "buildings-v4-hz-xixi-reed-bird-hide",
+    "name": "西溪竹帘观鸟屋",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://ori.hangzhou.com.cn/ornews/content/2025-04/11/content_8971506.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0080",
+    "id": "buildings-v4-hz-jiuxi-intake-hall",
+    "name": "之江沿岸取水泵房",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=66ad195a8285425386dcc7f5aadcefad.pdf",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0081",
+    "id": "buildings-v4-hz-jieshou-bmx-start-house",
+    "name": "界首小轮车出发台站",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://www.hangzhou2022.cn/fw/emwtjd/202203/t20220329_46014.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0082",
+    "id": "buildings-v4-hz-zhakou-inspection-shed",
+    "name": "闸口铁路检修库类型",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://www.zjda.gov.cn/art/2020/5/9/art_1229005493_42867688.html",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0083",
+    "id": "buildings-v4-hz-qingshan-catenary-market",
+    "name": "青山村钢索穿竹集市棚",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/603d52d921e5105f617aca871194279119b648d4/source-buildings-745c7f9710c69064a706.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0084",
+    "id": "buildings-v4-hz-fengshan-water-gate",
+    "name": "凤山水城门",
+    "author": "Original Lab contributors；Dario Barresi、Rico Cilliers；Adobe",
+    "license": "MIT（原创几何与代码） / CC0-1.0（岩面纹理） / OFL-1.1（碑字轮廓）",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://wbdl.hzwbzx.cn/house?id=27",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0085",
+    "id": "buildings-v4-hz-nanping-bellhouse",
+    "name": "南屏山二层木钟楼",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://eng.hangzhou.gov.cn/art/2021/3/10/art_811216_58875578.html",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0086",
+    "id": "buildings-v4-hz-gongchen-customs-arcade",
+    "name": "拱宸桥洋关双层砖券廊",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ff3e2e67deb56d52f21a06e751ace2243a75c865/source-buildings-d149a62b8d6d163e7c6b.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0087",
+    "id": "buildings-v4-hz-qiushi-academy-porch",
+    "name": "求是书院六扇格门抱厦",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/063f59bc1a80e5b136fdf43b84eb38000b07c3a9/source-buildings-ca8d3bd3ff7c7c15bf5d.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0088",
+    "id": "buildings-v4-hz-qinghefang-apothecary",
+    "name": "清河坊天棚药号营业厅",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://wbdl.hzwbzx.cn/house?id=8",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0089",
+    "id": "buildings-v4-hz-longxing-octagonal-pillar",
+    "name": "灯芯巷八棱经幢",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/92c9669a666e2cdf669258b66a864df19baef3d3/source-buildings-2f73f945376260c0345e.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0090",
+    "id": "buildings-v4-hz-sandun-sorting-shelter",
+    "name": "三墩住区分类投放与洗手棚",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be3d8c515ccf2af8c90e6bfe3d1f92930b862f36/source-buildings-d207fda31dae29696217.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "JZ0091",
+    "id": "buildings-v4-hz-fenghuang-triple-vault",
+    "name": "山巷三穹无梁礼拜殿",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://www.hztyzx.org.cn/article/3767.html",
+    "origin": "generated"
+  }
+]
